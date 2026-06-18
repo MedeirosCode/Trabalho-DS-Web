@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Livraria Núcleo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="menu-lateral">
+        <header class="logo-area">
+            <h1>N</h1>
+            <span>NÚCLEO <br><small>LIVRARIA</small></span>
+        </header>
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li class="dropdown">
+                <button class="dropbtn">Serviços &blacktriangledown;</button>
+                <ul class="dropdown-content">
+                    <li><a href="servicos.html#consultoria">Consultoria</a></li>
+                    <li><a href="servicos.html#planejamento">Planejamento</a></li>
+                    <li><a href="servicos.html#execucao">Execução</a></li>
+                </ul>
+            </li>
+            <li><a href="contato.html" class="active">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main class="conteudo-principal">
+        <header>
+            <h2>Trabalhe Conosco / Solicite Orçamento</h2>
+            <p>Preencha os dados abaixo para se cadastrar como vendedor no Marketplace.</p>
+        </header>
+
+        <section>
+            <form id="formCadastro">
+                <label for="txtNome">Nome Completo:</label>
+                <input type="text" id="txtNome" required placeholder="Seu nome">
+
+                <label for="txtEmail">E-mail Corporativo:</label>
+                <input type="email" id="txtEmail" required placeholder="nome@provedor.com">
+
+                <label for="numLivros">Quantidade de livros no acervo:</label>
+                <input type="number" id="numLivros" min="1" required>
+
+                <label for="dateInicio">Data de Início das Vendas:</label>
+                <input type="date" id="dateInicio" required>
+
+                <label for="txtCategoria">Categoria Principal:</label>
+                <select id="txtCategoria" required>
+                    <option value="">Selecione...</option>
+                    <option value="Tecnologia">Tecnologia</option>
+                    <option value="Literatura">Literatura Nacional</option>
+                    <option value="Didáticos">Livros Didáticos</option>
+                </select>
+
+                <button type="submit">Enviar Dados</button>
+                <button type="reset" id="btnLimpar">Limpar Formulário</button>
+            </form>
+        </section>
+
+        <section id="painelResultado">
+            <h3>Dados Recebidos com Sucesso:</h3>
+            <p>Preencha e envie o formulário acima para ver o resultado dinâmico aqui.</p>
+        </section>
+
+        <footer>
+            <address>
+                <p>IFSP Campus Boituva - Disciplina de Desenvolvimento Web</p>
+                <p>Professora: Giorjety Licorini Dias</p>
+            </address>
+        </footer>
+    </main>
+
+    <script src="js/contato.js"></script>
+</body>
+</html>
